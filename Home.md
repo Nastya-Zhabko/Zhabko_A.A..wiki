@@ -1,10 +1,10 @@
 # Отчет о лабораторных работах
-# студент группы [ИДБ-18-07](https://github.com/stankin/design-2018/wiki/list-idb-15-xx) Жабко А.А.
+# студент группы [ИДБ-18-07] Жабко А.А.
 
 ## Лабораторная 1
 
 Предложение: Художник рисует картину.
-![](https://sun9-57.userapi.com/impg/_3bEHXhJWOWhKNBjZsx8ms1u7gCnml0VA-44oQ/rT4g8e00JZs.jpg?size=897x621&quality=96&sign=9491539ee4e54428f25ba06387c01521&type=album)
+![](https://sun9-57.userapi.com/impg/9mAFAG4LM7kMg_N7k1sHE2zGysSFPWolNNd1yw/Pq9bzSxGxBg.jpg?size=799x532&quality=96&sign=206e75fb10eb1ce7c1cac56d6f5f6583&type=album)
 Предложение после: Получая заказ, художник рисует картину красками с помощью кистей
 
 ## Диаграмма классов

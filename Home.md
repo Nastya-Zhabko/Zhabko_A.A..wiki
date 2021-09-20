@@ -4,7 +4,7 @@
 ## Лабораторная 1
 
 Предложение: Художник рисует картину.
-![](https://sun9-62.userapi.com/impg/rl87nFJVER1kIim3FAamdnS5lqjT65NMBgDlWQ/hbgfI8tcbco.jpg?size=896x621&quality=96&sign=953d5c12037bbb43424e89bb2166a92d&type=album)
+![](https://sun9-57.userapi.com/impg/_3bEHXhJWOWhKNBjZsx8ms1u7gCnml0VA-44oQ/rT4g8e00JZs.jpg?size=897x621&quality=96&sign=9491539ee4e54428f25ba06387c01521&type=album)
 Предложение после: Получая заказ, художник рисует картину красками с помощью кистей
 
 ## Диаграмма классов
@@ -13,7 +13,7 @@
 
 ##Диаграмма прецедентов
 
-![](https://sun9-29.userapi.com/impg/29no6XiOv9Eu9aVeAG5NorwPxdr4UoyIGQRPvA/W9giF8n26UQ.jpg?size=759x89&quality=96&sign=16fac376f8238c948e1c2cbdea416059&type=album)
+![](https://sun9-9.userapi.com/impg/Ipc3qJt-bg8O_LbpF5wq8QMSuAYrlTKiTIrP_w/H-bf3I-IBlc.jpg?size=753x89&quality=96&sign=899e6add2a3a1963b8521f9c558785fb&type=album)
 
 ## Лабораторная 2
 

@@ -17,16 +17,16 @@
 
 ## Лабораторная 2
 
-##IDEF0-диаграмма
+## IDEF0-диаграмма
 ![](https://sun9-28.userapi.com/impg/v0W7JVgqZgXSyuQetmBENzuXHupu9DTG8RLu3A/zfgNbx5-7bg.jpg?size=799x532&quality=96&sign=82cfeb2819cc6d3c3daa730937edfe36&type=album)
 
-##Декомпозиция
+## Декомпозиция
 ![](https://sun9-29.userapi.com/impg/gLLLAF_bF4gO1XH1q_4jogtfHIOwJZyMSaaVCg/reyrQ95cPBY.jpg?size=799x532&quality=96&sign=d1600d43dddc3cfe6b127e3768cedce7&type=album)
 
-##DFD-диаграмма (А1)
+## DFD-диаграмма (А1)
 ![](https://sun9-70.userapi.com/impg/YSKkQfTUrJSL3EhF_5dC8I6vNc4g62YnfVYQ8w/3PjYQUURsh8.jpg?size=799x532&quality=96&sign=46a5728e389490ecadea85141f99cba8&type=album)
 
-##Диаграмма прецедентов
+## Диаграмма прецедентов
 
 ## Лабораторная 3
 

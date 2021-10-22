@@ -21,10 +21,14 @@
 ![](https://sun9-28.userapi.com/impg/v0W7JVgqZgXSyuQetmBENzuXHupu9DTG8RLu3A/zfgNbx5-7bg.jpg?size=799x532&quality=96&sign=82cfeb2819cc6d3c3daa730937edfe36&type=album)
 
 ## Декомпозиция
-![](https://sun9-29.userapi.com/impg/gLLLAF_bF4gO1XH1q_4jogtfHIOwJZyMSaaVCg/reyrQ95cPBY.jpg?size=799x532&quality=96&sign=d1600d43dddc3cfe6b127e3768cedce7&type=album)
-
+![](https://sun9-86.userapi.com/impg/ddke4OHLxEQlPOsCDxI1WXNacWALL8pAaENYyA/Rk3UsIuCDYo.jpg?size=799x532&quality=96&sign=085da36a7d871a096799571fc10502a9&type=album)
+* А1 - Определение технического задания. На основе требований заказчика, менеджер формулирует техническое задание.
+* А2 - Подготовка материалов. Менеджер предоставляет художнику необходимые для картины материалы.
+* А3 - Создание наброска. Художник создает набросок, который показывает заказчику и получает обратную связь.
+* А4 - Создание картины. На основании обратной связи, художник создает картину.
 ## DFD-диаграмма (А1)
 ![](https://sun9-70.userapi.com/impg/YSKkQfTUrJSL3EhF_5dC8I6vNc4g62YnfVYQ8w/3PjYQUURsh8.jpg?size=799x532&quality=96&sign=46a5728e389490ecadea85141f99cba8&type=album)
+В данную систему менеджер вносит требования заказчика и формирует на их основе заказ.
 
 ## Диаграмма прецедентов
 ![](https://sun9-66.userapi.com/impg/bjKYg-wOYRjIrfcuj0V1ocQhGCBHNIQtPNgScQ/hfOUjy-Gbag.jpg?size=1193x89&quality=96&sign=1183a8a16f8555f3e30e3c774194a75b&type=album)

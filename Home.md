@@ -27,6 +27,7 @@
 ![](https://sun9-70.userapi.com/impg/YSKkQfTUrJSL3EhF_5dC8I6vNc4g62YnfVYQ8w/3PjYQUURsh8.jpg?size=799x532&quality=96&sign=46a5728e389490ecadea85141f99cba8&type=album)
 
 ## Диаграмма прецедентов
+![](https://sun9-66.userapi.com/impg/bjKYg-wOYRjIrfcuj0V1ocQhGCBHNIQtPNgScQ/hfOUjy-Gbag.jpg?size=1193x89&quality=96&sign=1183a8a16f8555f3e30e3c774194a75b&type=album)
 
 ## Лабораторная 3
 
